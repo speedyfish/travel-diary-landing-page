@@ -1,25 +1,79 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fffcf6;
+  --foreground: #2d2a26;
 }
 
+/* the purpose of inline here is so that variable can be used, just skips an extra lookup */
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  /* Default font */
   --font-sans: var(--font-jost);
+
+  /* Secondary fonts */
+  --font-quicksand: var(--font-quicksand);
+  --font-playfair: var(--font-playfair-display);
+  --color-mint-500: oklch(0.72 0.11 178);
+  --color-pink-500: oklch(0.72 0.11 328);
+  /* --breakpoint-md: 640px; */
+}
+
+@theme {
+  --color-mint-500: oklch(0.72 0.11 178);
+  --color-pink-500: oklch(0.72 0.11 328);
+  --bg-mint-500: #34d399;
+  --bg-pink-500: #d73cb0;
+  /* --breakpoint-md: 640px; */
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #18181b;
+    --foreground: #f4f4f5;
   }
 }
 
+/* this takes precidence over inline styling */
 body {
+  @apply font-sans;
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-sans);
+}
+
+@layer components {
+  .heading-1 {
+    @apply font-playfair text-6xl font-bold tracking-tight;
+  }
+
+  .heading-2 {
+    @apply font-playfair text-4xl font-semibold;
+  }
+
+  .body {
+    @apply font-sans text-base;
+  }
+
+  .button-text {
+    @apply font-sans font-medium;
+  }
+  .nav-link {
+    @apply font-sans font-medium text-sm;
+  }
+
+  .heading-hero {
+    @apply font-playfair text-6xl font-bold;
+  }
+
+  .heading-section {
+    @apply font-playfair text-4xl font-semibold;
+  }
+
+  .bg-facets {
+    background-image: url(https://assets.splitwise.com/assets/images/core/facets.png);
+    background-size: 1000px;
+    background-repeat: repeat-x;
+    background-position: center 0px;
+  }
 }

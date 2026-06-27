@@ -1,9 +1,17 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Jost } from "next/font/google";
+import { Jost, Quicksand } from "next/font/google";
 import "./globals.css";
+import Link from "next/link";
+import Navbar from "@/components/Navbar";
 
 const jost = Jost({
   variable: "--font-jost",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+const quicksand = Quicksand({
+  variable: "--font-quicksand",
   subsets: ["latin"],
   display: "swap",
 });
@@ -19,8 +27,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${jost.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html
+      lang="en"
+      className={`${jost.variable} ${quicksand.variable} h-full antialiased`}
+    >
+      <body className="min-h-full flex flex-col bg-background">
+        <Navbar />
+        {children}
+      </body>
     </html>
   );
 }

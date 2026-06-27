@@ -1,11 +1,14 @@
+import FeatureGrid from "@/components/FeatureGrid";
+import Home from "@/components/Home";
 import Navbar from "@/components/Navbar";
 import Image from "next/image";
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black ">
-      <Navbar />
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
+    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-green-500 ">
+      <main className="flex flex-1 w-full flex-col items-center justify-between  bg-purple dark:bg-pink-100 sm:items-start">
+        <Home />
+        <FeatureGrid />
         <Image
           className="dark:invert"
           src="/next.svg"
@@ -16,7 +19,9 @@ export default function Home() {
         />
 
         <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className={` text-4xl font-semibold`}>Hello my boys</h1>
+          <h1 className={` font-playfair  text-4xl font-semibold`}>
+            Hello my boys
+          </h1>
           <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
             Looking for a starting point or more instructions? Head over to{" "}
             <a

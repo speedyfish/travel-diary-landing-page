@@ -1,18 +1,41 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { useState } from "react";
-
-const links = [
-  { href: "/", label: "Home" },
-  { href: "/features", label: "Features" },
-  { href: "/pricing", label: "Pricing" },
-  { href: "/download", label: "Download" },
-];
+import { useEffect, useState } from "react";
+import { NAV_LINKS } from "@/constants/navigation";
 
 export default function Navbar() {
-  const pathname = usePathname();
+  const [activeSection, setActiveSection] = useState("home");
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visibleEntries = entries.filter((entry) => entry.isIntersecting);
+
+        if (visibleEntries.length === 0) return;
+
+        const mostVisible = visibleEntries.reduce((a, b) =>
+          a.intersectionRatio > b.intersectionRatio ? a : b
+        );
+
+        setActiveSection(mostVisible.target.id);
+      },
+      {
+        threshold: [0.25, 0.5, 0.75],
+      }
+    );
+
+    for (const { href } of NAV_LINKS) {
+      const section = document.getElementById(href);
+
+      if (section) {
+        observer.observe(section);
+      }
+    }
+
+    return () => observer.disconnect();
+  }, []);
+
   const [open, setOpen] = useState(false);
 
   return (
@@ -27,15 +50,15 @@ export default function Navbar() {
 
           {/* Desktop nav */}
           <div className="hidden md:flex items-center gap-8">
-            {links.map((link) => {
-              const isActive = pathname === link.href;
+            {NAV_LINKS.map((link) => {
+              const isActive = activeSection === link.href;
 
               return (
                 <Link
                   key={link.href}
-                  href={link.href}
+                  href={`#${link.href}`}
                   className={`
-                    text-sm transition-all duration-200 relative
+                    transition-all duration-200 relative nav-link
                     ${
                       isActive
                         ? "text-black dark:text-white font-medium"
@@ -73,13 +96,13 @@ export default function Navbar() {
           `}
         >
           <div className="px-6 pb-4 flex flex-col gap-4">
-            {links.map((link) => {
-              const isActive = pathname === link.href;
+            {NAV_LINKS.map((link) => {
+              const isActive = activeSection === link.href;
 
               return (
                 <Link
                   key={link.href}
-                  href={link.href}
+                  href={`#${link.href}`}
                   onClick={() => setOpen(false)}
                   className={`
                     text-sm py-2 transition-all
