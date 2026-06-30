@@ -16,7 +16,7 @@ export default function Home() {
   const [visible, setVisible] = useState(true);
 
   useEffect(() => {
-    let timeout;
+    let timeout: ReturnType<typeof setTimeout>;
     const interval = setInterval(() => {
       // Fade out
       setVisible(false);
@@ -34,7 +34,7 @@ export default function Home() {
       clearInterval(interval);
       clearTimeout(timeout);
     };
-  }, []);
+  }, [phrases.length]);
 
   return (
     <section className="w-full py-10" id="home">

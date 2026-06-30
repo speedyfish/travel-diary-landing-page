@@ -5,7 +5,7 @@ const FeatureList = () => {
     <section className="py-20  mx-auto">
       <div className="container px-8 ">
         <h2 className="heading-1 text-center mb-12">
-          Why You'll Love Travel Diary
+          Why You&apos;ll Love Travel Diary
         </h2>
 
         <div className="max-w-2xl mx-auto space-y-6">

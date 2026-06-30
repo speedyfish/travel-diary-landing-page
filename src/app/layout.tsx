@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Jost, Quicksand } from "next/font/google";
 import "./globals.css";
-import Link from "next/link";
 import Navbar from "@/components/Navbar";
 
 const jost = Jost({

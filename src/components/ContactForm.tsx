@@ -18,9 +18,9 @@ export default function ContactForm() {
               <h1 className="heading-1">Have Feedback?</h1>
 
               <p className="mt-4 leading-7">
-                We'd love to hear from you. Whether you've found a bug, have an
-                idea for a new feature, or simply need a hand getting started,
-                your feedback helps make the app better.
+                We&apos;d love to hear from you. Whether you&apos;ve found a
+                bug, have an idea for a new feature, or simply need a hand
+                getting started, your feedback helps make the app better.
               </p>
             </div>
 
@@ -64,7 +64,7 @@ export default function ContactForm() {
                 />
 
                 <p className="mt-2 text-sm text-muted-foreground">
-                  Optional, but include it if you'd like a reply.
+                  Optional, but include it if you&apos;d like a reply.
                 </p>
               </div>
 
