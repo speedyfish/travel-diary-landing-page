@@ -6,29 +6,29 @@ const features = [
   {
     title: "Track Expenses",
     description: "Keep track of your expenses on the go.",
-    imageSrc: "/images/viewTrip.png",
+    imageSrc: "/images/track.png",
   },
   {
     title: "Upload Images",
     description:
       "You can upload images, add location and description to your expenses.",
-    imageSrc: "/images/addExpense.png",
+    imageSrc: "/images/images.png",
   },
   {
     title: "Nice Charts",
     description: "Know your spending habits with nice charts.",
-    imageSrc: "/images/pie.PNG",
+    imageSrc: "/images/charts.PNG",
   },
   {
     title: "View expenses on map",
     description: "Pin your expenses on the map ",
-    imageSrc: "/images/mapExpense.png",
+    imageSrc: "/images/map.png",
   },
 ];
 
 export default function FeatureGrid() {
   return (
-    <section className="mx-auto w-full py-10 bg-blue-100" id="features">
+    <section className="mx-auto w-full py-10" id="features">
       <div
         className="
           grid

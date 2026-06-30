@@ -2,7 +2,7 @@
 
 :root {
   --background: #fffcf6;
-  --foreground: #2d2a26;
+  --foreground: #212427;
 }
 
 /* the purpose of inline here is so that variable can be used, just skips an extra lookup */
@@ -15,8 +15,6 @@
   /* Secondary fonts */
   --font-quicksand: var(--font-quicksand);
   --font-playfair: var(--font-playfair-display);
-  --color-mint-500: oklch(0.72 0.11 178);
-  --color-pink-500: oklch(0.72 0.11 328);
   /* --breakpoint-md: 640px; */
 }
 
@@ -25,13 +23,21 @@
   --color-pink-500: oklch(0.72 0.11 328);
   --bg-mint-500: #34d399;
   --bg-pink-500: #d73cb0;
+  --color-lightGrey: #a8a8a8;
+  --color-darkPurple: #bb8fce;
+  --color-hotRed: #ff4646;
+  --color-darkBlue: #5dade2;
+  --color-darkGreen: #6fcf97;
+  --color-primaryOrange: #ff852d;
+  --color-darkOrange: #e66f1f;
+  --color-backgroundBlue: #1e3a8a;
   /* --breakpoint-md: 640px; */
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #18181b;
-    --foreground: #f4f4f5;
+    --background: #1e1a17;
+    --foreground: #fff7f0;
   }
 }
 
@@ -44,7 +50,7 @@ body {
 
 @layer components {
   .heading-1 {
-    @apply font-playfair text-6xl font-bold tracking-tight;
+    @apply font-quicksand text-4xl font-bold tracking-tight;
   }
 
   .heading-2 {
