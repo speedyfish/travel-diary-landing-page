@@ -2,9 +2,6 @@ import FeatureGrid from "@/components/FeatureGrid";
 import FeatureList from "@/components/FeatureList";
 import ContactForm from "@/components/ContactForm";
 import Home from "@/components/Home";
-import Navbar from "@/components/Navbar";
-import Image from "next/image";
-import FeedbackForm from "@/components/FeedbackForm";
 
 export default function HomePage() {
   return (
@@ -14,7 +11,6 @@ export default function HomePage() {
         <FeatureGrid />
         <FeatureList />
         <ContactForm />
-        {/* <FeedbackForm /> */}
       </main>
     </div>
   );

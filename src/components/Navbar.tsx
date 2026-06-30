@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { NAV_LINKS } from "@/constants/navigation";
+import Image from "next/image";
 
 export default function Navbar() {
   const [activeSection, setActiveSection] = useState("home");
@@ -44,9 +45,17 @@ export default function Navbar() {
       <nav className="backdrop-blur-xl bg-white/60 dark:bg-black/40 border-b border-black/10 dark:border-white/10">
         <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="font-semibold text-lg tracking-tight">
-            TravelDiary
-          </Link>
+          <div className="flex flex-row items-center gap-8">
+            <Image
+              src="/images/logo.png"
+              width={40}
+              height={40}
+              alt="Travel Diary: Budget Tracker logo"
+            />
+            <Link href="/" className="font-semibold text-lg tracking-tight">
+              Travel Diary: Budget Tracker
+            </Link>
+          </div>
 
           {/* Desktop nav */}
           <div className="hidden md:flex items-center gap-8">
