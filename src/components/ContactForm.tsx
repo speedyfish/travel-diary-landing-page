@@ -6,7 +6,7 @@ export default function ContactForm() {
 
   return (
     <section
-      className="py-24 mx-auto w-full dark:bg-backgroundBlue"
+      className="pb-24 mx-auto w-full  dark:bg-backgroundBlue"
       id="contact"
     >
       <div className="max-w-3xl px-6 mx-auto">
@@ -37,7 +37,7 @@ export default function ContactForm() {
                 <select
                   name="category"
                   id="category"
-                  className="w-full rounded-xl border border-border bg-background px-4 py-3 text-foreground outline-none transition focus:border-primary"
+                  className="w-full rounded-xl border border-border border-lightGrey bg-background px-4 py-3 text-foreground outline-none transition focus:border-primary"
                 >
                   <option>Feature Request</option>
                   <option>Bug Report</option>
@@ -60,7 +60,7 @@ export default function ContactForm() {
                   id="email"
                   type="email"
                   placeholder="you@example.com"
-                  className="w-full rounded-xl border border-border bg-background px-4 py-3 text-foreground placeholder:text-muted-foreground outline-none transition focus:border-primary"
+                  className="w-full rounded-xl border border-border border-lightGrey bg-background px-4 py-3 text-foreground placeholder:text-muted-foreground outline-none transition focus:border-primary"
                 />
 
                 <p className="mt-2 text-sm text-muted-foreground">
@@ -83,7 +83,7 @@ export default function ContactForm() {
                   name="message"
                   rows={6}
                   placeholder="Tell us what's on your mind..."
-                  className="w-full resize-none rounded-xl border border-border bg-background px-4 py-3 text-foreground placeholder:text-muted-foreground outline-none transition focus:border-primary"
+                  className="w-full resize-none rounded-xl border border-border border-lightGrey bg-background px-4 py-3 text-foreground placeholder:text-muted-foreground outline-none transition focus:border-primary"
                 />
               </div>
 

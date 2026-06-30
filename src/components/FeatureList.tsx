@@ -2,7 +2,7 @@ import { FEATURES } from "@/constants/features";
 
 const FeatureList = () => {
   return (
-    <section className="py-20  mx-auto">
+    <section className="py-20  mx-auto ">
       <div className="container px-8 ">
         <h2 className="heading-1 text-center mb-12">
           Why You&apos;ll Love Travel Diary

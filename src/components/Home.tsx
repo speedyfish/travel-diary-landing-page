@@ -7,9 +7,9 @@ import { useEffect, useState } from "react";
 export default function Home() {
   const phrases = [
     { text: "track expenses.", color: "text-darkGreen" },
+    { text: "keep to your budget.", color: "text-darkBlue" },
     { text: "save memories.", color: "text-darkPurple" },
     { text: "see where you travelled.", color: "text-hotRed" },
-    { text: "keep to your budget.", color: "text-darkBlue" },
   ];
 
   const [index, setIndex] = useState(0);
@@ -67,20 +67,32 @@ export default function Home() {
                 </p>
 
                 <div className="flex flex-row gap-6">
-                  <Image
-                    width={1000}
-                    height={298}
-                    src="/images/app-store-badge.png"
-                    alt="Get it on Google Play"
-                    className="w-40 h-auto"
-                  />
-                  <Image
-                    width={1000}
-                    height={298}
-                    src="/images/google-play-badge.png"
-                    alt="Get it on Google Play"
-                    className="w-40 h-auto"
-                  />
+                  <Link
+                    href="https://apps.apple.com/sg/app/travel-diary-budget-tracker/id6477442996"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <Image
+                      width={1000}
+                      height={298}
+                      src="/images/app-store-badge.png"
+                      alt="Get it on Google Play"
+                      className="w-40 h-auto"
+                    />
+                  </Link>
+                  <Link
+                    href="https://play.google.com/store/apps/details?id=com.brianlimjj.triptracker&pcampaignid=web_share"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <Image
+                      width={1000}
+                      height={298}
+                      src="/images/google-play-badge.png"
+                      alt="Get it on Google Play"
+                      className="w-40 h-auto"
+                    />
+                  </Link>
                 </div>
               </div>
             </div>

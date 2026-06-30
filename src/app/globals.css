@@ -49,6 +49,9 @@ body {
 }
 
 @layer components {
+  html {
+    scroll-padding-top: 72px; /* Match the height of your sticky header */
+  }
   .heading-1 {
     @apply font-quicksand text-4xl font-bold tracking-tight;
   }

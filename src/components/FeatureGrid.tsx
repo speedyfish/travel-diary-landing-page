@@ -17,7 +17,7 @@ const features = [
   {
     title: "Nice Charts",
     description: "Know your spending habits with nice charts.",
-    imageSrc: "/images/charts.PNG",
+    imageSrc: "/images/charts.png",
   },
   {
     title: "View expenses on map",
@@ -28,7 +28,7 @@ const features = [
 
 export default function FeatureGrid() {
   return (
-    <section className="mx-auto w-full py-10" id="features">
+    <section className="mx-auto w-full my-16" id="features">
       <div
         className="
           grid
